@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797448782486,
+  "lastUpdate": 1797448812109,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -800033,90 +800033,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "badrishc@microsoft.com",
-            "name": "Badrish Chandramouli",
-            "username": "badrishc"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "67b50105c3565417e9c3b069d7bee856c83eaf52",
-          "message": "Consolidate NuGet dependency updates (supersedes #2339, #2377, #2391) (#2407)\n\n* Consolidate NuGet dependency updates\n\nMoves Microsoft.Extensions.*, System.Text.Json and System.Numerics.Tensors\nto 11.0.0 together. Central transitive pinning rejects a partial move:\nMicrosoft.Extensions.Logging.Console 11.0.0 needs System.Text.Json 11.0.0.\n\nAlso updates Microsoft.CodeAnalysis, Microsoft.NET.Test.Sdk,\nNUnit3TestAdapter, Microsoft.Extensions.TimeProvider.Testing,\nIdentityModel and Microsoft.VisualStudio.Threading.Analyzers, and moves\nStackExchange.Redis to 3.3.1.\n\nNUnit stays at 4.5.1 and StackExchange.Redis at 3.3.x; Dependabot now\nskips NUnit major and StackExchange.Redis minor/major versions. NUnit 5\nrequires a test migration, and StackExchange.Redis 3.4 changes cluster\nrouting in ways the cluster tests need to be migrated for.\n\nTsavorite CI jobs now also run when root build inputs change\n(Directory.Packages.props, Directory.Build.props/targets, global.json),\nwhich Tsavorite inherits.\n\nSupersedes #2339, #2377 and #2391.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087\n\n* Compare ParentNodeId in cluster test config matching\n\nClusterTestUtils.MatchConfig compared ClusterNode.Parent with !=, which\nis reference equality. StackExchange.Redis 3.2.1 always returned null\nfrom Parent, so the check never failed; from 3.2.15 Parent resolves to a\nnode of each configuration, so configurations with a replica never\nmatched and WaitForConfigPropagation timed out.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087\n\n---------\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087",
-          "timestamp": "2026-11-19T11:29:45-08:00",
-          "tree_id": "ebe1ac0f9acf1e41fa59e07c40faa123ea0f6414",
-          "url": "https://github.com/microsoft/garnet/commit/67b50105c3565417e9c3b069d7bee856c83eaf52"
-        },
-        "date": 1795117115853,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
-            "value": 302.02111516680037,
-            "unit": "ns",
-            "range": "± 2.176497207352089"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
-            "value": 315.0340461730957,
-            "unit": "ns",
-            "range": "± 2.4054955715712794"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
-            "value": 288.11493555704754,
-            "unit": "ns",
-            "range": "± 2.3232175763234704"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
-            "value": 280.88290214538574,
-            "unit": "ns",
-            "range": "± 1.8141351232719074"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
-            "value": 309.11764701207477,
-            "unit": "ns",
-            "range": "± 0.7749549467786067"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
-            "value": 320.8406098683675,
-            "unit": "ns",
-            "range": "± 2.454373560241036"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
-            "value": 217.83344575337,
-            "unit": "ns",
-            "range": "± 1.3937729169928816"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
-            "value": 159.69731296811784,
-            "unit": "ns",
-            "range": "± 0.9014810491189358"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
-            "value": 203.68375480175018,
-            "unit": "ns",
-            "range": "± 3.9817887651328014"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
-            "value": 274.11997820201674,
-            "unit": "ns",
-            "range": "± 5.7880764126416455"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "kmontrose@microsoft.com",
             "name": "kevin-montrose",
             "username": "kevin-montrose"
@@ -804227,6 +804143,90 @@ window.BENCHMARK_DATA = {
             "value": 279.7365529196603,
             "unit": "ns",
             "range": "± 2.237900831120662"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "137208167+GNevez@users.noreply.github.com",
+            "name": "Guilherme Neves",
+            "username": "GNevez"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f7ea2f43063df21335c0eb687ad81010d7de6c20",
+          "message": "Write RESP doubles with invariant culture (#2500)",
+          "timestamp": "2026-12-16T11:12:33-08:00",
+          "tree_id": "75eba89d42119a69b237110a95b2aac776f9ed68",
+          "url": "https://github.com/microsoft/garnet/commit/f7ea2f43063df21335c0eb687ad81010d7de6c20"
+        },
+        "date": 1797448806218,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
+            "value": 143.23705519948686,
+            "unit": "ns",
+            "range": "± 4.111578469192994"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
+            "value": 164.55138127009073,
+            "unit": "ns",
+            "range": "± 1.3338930992225284"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
+            "value": 142.3242425918579,
+            "unit": "ns",
+            "range": "± 2.1226808351701143"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
+            "value": 141.73090287617273,
+            "unit": "ns",
+            "range": "± 2.272325423634703"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
+            "value": 171.00420594215393,
+            "unit": "ns",
+            "range": "± 3.244058362814778"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
+            "value": 175.86138089497885,
+            "unit": "ns",
+            "range": "± 2.6775402797300445"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
+            "value": 101.27289692560832,
+            "unit": "ns",
+            "range": "± 1.5577851635711306"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
+            "value": 77.56807359994626,
+            "unit": "ns",
+            "range": "± 3.180956084308584"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
+            "value": 108.48062708973885,
+            "unit": "ns",
+            "range": "± 1.847754216980917"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
+            "value": 149.46193975560806,
+            "unit": "ns",
+            "range": "± 3.0140419704597194"
           }
         ]
       }
