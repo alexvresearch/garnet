@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797456688403,
+  "lastUpdate": 1797456701057,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -797631,54 +797631,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "193022578+jayhemnani9910@users.noreply.github.com",
-            "name": "Jay Hemnani",
-            "username": "jayhemnani9910"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "d19ae24ba61d2e90ed79fa310f7b6b4d247a93c0",
-          "message": "Write a RESP3 null for missing keys in MGET (#2410)\n\nMGetReadArgBatch wrote every missing key with TryWriteNull, the RESP2 $-1, also\non RESP3 connections. redis-py 8 uses RESP3 by default and blocks reading $-1 as\na bulk string, so mget() with any missing key hangs. Use the session's\nprotocol-aware WriteNull.\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T16:03:49-05:00",
-          "tree_id": "1460bd8a3044a4533db24582d55a06e8105e16e0",
-          "url": "https://github.com/microsoft/garnet/commit/d19ae24ba61d2e90ed79fa310f7b6b4d247a93c0"
-        },
-        "date": 1795122555297,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
-            "value": 27129.31915283203,
-            "unit": "ns",
-            "range": "± 390.14695438051194"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
-            "value": 28848.53739420573,
-            "unit": "ns",
-            "range": "± 253.1886300458361"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
-            "value": 20165.491943359375,
-            "unit": "ns",
-            "range": "± 128.8549020025532"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
-            "value": 22293.295070103235,
-            "unit": "ns",
-            "range": "± 133.68719469349466"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "96085550+vazois@users.noreply.github.com",
             "name": "Vasileios Zois",
             "username": "vazois"
@@ -800025,6 +799977,54 @@ window.BENCHMARK_DATA = {
             "value": 21705.321451822918,
             "unit": "ns",
             "range": "± 91.10988828686419"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "43629888+ZainnQureshii@users.noreply.github.com",
+            "name": "Zain Qureshi",
+            "username": "ZainnQureshii"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b8b0f75802106654b3dacf05fddb7f04a3a944d9",
+          "message": "[Docs] Fix the checkout paths on the Onboarding page (#2502)\n\nThe \"Start hacking\" steps never enter the clone, and the server example\nruns `cd <root>/main/GarnetServer/`, which bash reads as input from a\nfile named root. The TLS guide and Tsavorite paths have a Garnet folder\nthat is not in the repository.\n\nEnter the clone after `git clone`, and give the paths from the\nrepository root.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-16T13:25:50-08:00",
+          "tree_id": "1be39c50fb7f2b4a0f31e5332d761e945c8a3161",
+          "url": "https://github.com/microsoft/garnet/commit/b8b0f75802106654b3dacf05fddb7f04a3a944d9"
+        },
+        "date": 1797456639065,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
+            "value": 31252.825055803572,
+            "unit": "ns",
+            "range": "± 194.179978735728"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
+            "value": 27719.535725911457,
+            "unit": "ns",
+            "range": "± 194.39922445538238"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
+            "value": 21837.97882080078,
+            "unit": "ns",
+            "range": "± 145.1278493870547"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
+            "value": 21632.112591083234,
+            "unit": "ns",
+            "range": "± 86.28867286630204"
           }
         ]
       }
