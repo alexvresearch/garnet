@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797458571027,
+  "lastUpdate": 1797458599559,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -791629,126 +791629,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "96085550+vazois@users.noreply.github.com",
-            "name": "Vasileios Zois",
-            "username": "vazois"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "4538a2ab46b768c36f063fabc80d32accd25fa71",
-          "message": "[Azure benchmark] Disable storage local users (#2185)\n\n* harden access to non-storage account\n\n* wip; RBAC integration\n\n* disable sharedKeyAccess when deploying storage account\n\n* add support for RBAC based vmss deployment\n\n* add validation to ensure PIM permissions allow for giving deployer perms to write and vmss to read the storage account\n\n* nit; placeholder naming in comments\n\n* address comments\n\n* add hiredis, fio and libaio\n\n* mount nvme raid-0 support\n\n* add nvme conf for garnet\n\n* enable support for pooled LightClient in ClusterBench\n\n* add new garnet profile and ltm conf for benchmark\n\n* rename property to be more descriptive\n\n* add testing\n\n* add diskless profile\n\n* add declarative cluster setup functionality\n\n* add benchmark declarative support\n\n* add benchmark configuration file support\n\n* add nvme service/install it at vmss deployment\n\n* rename\n\n* Add self-contained migration benchmark experiment\n\nConsolidate the migration runner, cluster and benchmark declarations, and preload profile under Azure.benchmark experiments/migration. Generate payload-specific profiles per run, retain shared slotless-primary support, and document paired SET/migration measurements.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 127152a7-7bb3-4963-9cee-a66c1bed11d4\n\n* add FastLoad option for resp bench\n\n* [Benchmark] Correct migration timing and add measurement utilities\n\nConvert MigrateBench stopwatch ticks using Stopwatch.Frequency and emit precise migration windows. Add route-selected directional NIC sampling and regression coverage for migration timing and benchmark configuration parsing.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 127152a7-7bb3-4963-9cee-a66c1bed11d4\n\n* [Benchmark] Add opt-in migration throughput and foreground workloads\n\nAdd migration parameter sweeps, effective-setting and cardinality validation, controlled cluster-aware GET/SET traffic, phase-aware latency summaries, and focused regression tests. Document legacy versus native server contracts, helper integration requirements, and fixed workload limitations.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 127152a7-7bb3-4963-9cee-a66c1bed11d4\n\n---------\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 127152a7-7bb3-4963-9cee-a66c1bed11d4",
-          "timestamp": "2026-11-19T14:00:41-08:00",
-          "tree_id": "030a02efa00d7aa9a13a058041e79a26e783be88",
-          "url": "https://github.com/microsoft/garnet/commit/4538a2ab46b768c36f063fabc80d32accd25fa71"
-        },
-        "date": 1795126135126,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AAD)",
-            "value": 13162.324358426607,
-            "unit": "ns",
-            "range": "± 61.59796219878278"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AAD)",
-            "value": 52070.540435791016,
-            "unit": "ns",
-            "range": "± 323.06704553715315"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AAD)",
-            "value": 56467.04656982422,
-            "unit": "ns",
-            "range": "± 795.5977256455104"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AAD)",
-            "value": 30458.035733736477,
-            "unit": "ns",
-            "range": "± 156.6938888567233"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: ACL)",
-            "value": 13175.619304112026,
-            "unit": "ns",
-            "range": "± 30.519438549867868"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: ACL)",
-            "value": 49698.98075764974,
-            "unit": "ns",
-            "range": "± 811.070230171613"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: ACL)",
-            "value": 53645.716900165266,
-            "unit": "ns",
-            "range": "± 174.24697936047042"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: ACL)",
-            "value": 30726.25488688151,
-            "unit": "ns",
-            "range": "± 533.9721605433654"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AOF)",
-            "value": 12706.870202200753,
-            "unit": "ns",
-            "range": "± 135.43089157738632"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AOF)",
-            "value": 57870.906834193636,
-            "unit": "ns",
-            "range": "± 370.38255612557896"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AOF)",
-            "value": 63523.43744303386,
-            "unit": "ns",
-            "range": "± 843.9261856063338"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AOF)",
-            "value": 52550.079951695036,
-            "unit": "ns",
-            "range": "± 391.12053307144976"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: None)",
-            "value": 12761.92163289388,
-            "unit": "ns",
-            "range": "± 94.97405129922696"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: None)",
-            "value": 50287.50836995443,
-            "unit": "ns",
-            "range": "± 328.2462044186961"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: None)",
-            "value": 53166.047424316406,
-            "unit": "ns",
-            "range": "± 591.5644266592627"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: None)",
-            "value": 30718.224284580774,
-            "unit": "ns",
-            "range": "± 294.9712557008224"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "jack@metajack.im",
             "name": "Jack Moffitt",
             "username": "metajack"
@@ -797623,6 +797503,126 @@ window.BENCHMARK_DATA = {
             "value": 29542.86967569987,
             "unit": "ns",
             "range": "± 446.18966496913686"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "96085550+vazois@users.noreply.github.com",
+            "name": "Vasileios Zois",
+            "username": "vazois"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0cb1a722b15d8b5629860530920ff18ac79046bd",
+          "message": "[Cluster] Cancel replay initialization before draining readers (#2493)\n\nClaim replay-store disposal atomically and cancel incomplete stream initialization before acquiring the writer lock. Drain initializers before disposing drivers and cancellation resources, preserving reentrant cleanup.\n\nAdd deterministic regression coverage for finite and infinite initialization timeouts.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\n\nCopilot-Session: 4ce7f261-8e45-449f-89e9-d49872f832d3",
+          "timestamp": "2026-12-16T13:54:40-08:00",
+          "tree_id": "65aa9840989f042072a574a5f1ba380ecea82c28",
+          "url": "https://github.com/microsoft/garnet/commit/0cb1a722b15d8b5629860530920ff18ac79046bd"
+        },
+        "date": 1797458547378,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AAD)",
+            "value": 36858.380423409595,
+            "unit": "ns",
+            "range": "± 34.15362561408702"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AAD)",
+            "value": 74657.9417561849,
+            "unit": "ns",
+            "range": "± 383.61035844791326"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AAD)",
+            "value": 86480.59888509115,
+            "unit": "ns",
+            "range": "± 599.4225452565341"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AAD)",
+            "value": 52367.062552897136,
+            "unit": "ns",
+            "range": "± 179.08771069395505"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: ACL)",
+            "value": 37057.227384440106,
+            "unit": "ns",
+            "range": "± 183.06827127187148"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: ACL)",
+            "value": 72226.0146484375,
+            "unit": "ns",
+            "range": "± 210.11377182934692"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: ACL)",
+            "value": 87635.21196695963,
+            "unit": "ns",
+            "range": "± 386.0486291677953"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: ACL)",
+            "value": 52869.138403320314,
+            "unit": "ns",
+            "range": "± 159.32683393179056"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AOF)",
+            "value": 37032.97572428385,
+            "unit": "ns",
+            "range": "± 350.1506136489209"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AOF)",
+            "value": 81174.52575276693,
+            "unit": "ns",
+            "range": "± 851.2770321978186"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AOF)",
+            "value": 99672.7140625,
+            "unit": "ns",
+            "range": "± 868.5772977320722"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AOF)",
+            "value": 94163.20475667318,
+            "unit": "ns",
+            "range": "± 855.3926439061031"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: None)",
+            "value": 36884.217557466945,
+            "unit": "ns",
+            "range": "± 53.9596679011808"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: None)",
+            "value": 71403.37952532087,
+            "unit": "ns",
+            "range": "± 207.83068060495367"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: None)",
+            "value": 84423.56541341146,
+            "unit": "ns",
+            "range": "± 105.76355658563195"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: None)",
+            "value": 53825.546330043246,
+            "unit": "ns",
+            "range": "± 200.71144829778467"
           }
         ]
       }
