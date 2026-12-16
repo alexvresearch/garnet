@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797456854911,
+  "lastUpdate": 1797456877747,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -817439,120 +817439,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "193022578+jayhemnani9910@users.noreply.github.com",
-            "name": "Jay Hemnani",
-            "username": "jayhemnani9910"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "d19ae24ba61d2e90ed79fa310f7b6b4d247a93c0",
-          "message": "Write a RESP3 null for missing keys in MGET (#2410)\n\nMGetReadArgBatch wrote every missing key with TryWriteNull, the RESP2 $-1, also\non RESP3 connections. redis-py 8 uses RESP3 by default and blocks reading $-1 as\na bulk string, so mget() with any missing key hangs. Use the session's\nprotocol-aware WriteNull.\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T16:03:49-05:00",
-          "tree_id": "1460bd8a3044a4533db24582d55a06e8105e16e0",
-          "url": "https://github.com/microsoft/garnet/commit/d19ae24ba61d2e90ed79fa310f7b6b4d247a93c0"
-        },
-        "date": 1795122824246,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
-            "value": 11636.978476388114,
-            "unit": "ns",
-            "range": "± 83.55730742364258"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
-            "value": 25459.412231445312,
-            "unit": "ns",
-            "range": "± 340.7835011431467"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
-            "value": 10194.182695661273,
-            "unit": "ns",
-            "range": "± 61.96675470854356"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
-            "value": 22015.047662908382,
-            "unit": "ns",
-            "range": "± 719.4457772270015"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
-            "value": 100634.69319661458,
-            "unit": "ns",
-            "range": "± 1380.2621040839517"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
-            "value": 9383.333042689732,
-            "unit": "ns",
-            "range": "± 57.316805433222086"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
-            "value": 10882.176513671875,
-            "unit": "ns",
-            "range": "± 61.616870085703596"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
-            "value": 9204.891263521635,
-            "unit": "ns",
-            "range": "± 49.26337627564877"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
-            "value": 10559.51167515346,
-            "unit": "ns",
-            "range": "± 56.65396869225423"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
-            "value": 76778.79231770833,
-            "unit": "ns",
-            "range": "± 537.678261589265"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
-            "value": 12718.203633626303,
-            "unit": "ns",
-            "range": "± 115.95745905728072"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
-            "value": 14925.564451891967,
-            "unit": "ns",
-            "range": "± 952.305725977672"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
-            "value": 10095.538736979166,
-            "unit": "ns",
-            "range": "± 119.55235754769502"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
-            "value": 12539.93424635667,
-            "unit": "ns",
-            "range": "± 33.88756224190209"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
-            "value": 87616.61376953125,
-            "unit": "ns",
-            "range": "± 1142.920840415569"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "96085550+vazois@users.noreply.github.com",
             "name": "Vasileios Zois",
             "username": "vazois"
@@ -823133,6 +823019,120 @@ window.BENCHMARK_DATA = {
             "value": 84820.99130667892,
             "unit": "ns",
             "range": "± 3416.945316773251"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "43629888+ZainnQureshii@users.noreply.github.com",
+            "name": "Zain Qureshi",
+            "username": "ZainnQureshii"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b8b0f75802106654b3dacf05fddb7f04a3a944d9",
+          "message": "[Docs] Fix the checkout paths on the Onboarding page (#2502)\n\nThe \"Start hacking\" steps never enter the clone, and the server example\nruns `cd <root>/main/GarnetServer/`, which bash reads as input from a\nfile named root. The TLS guide and Tsavorite paths have a Garnet folder\nthat is not in the repository.\n\nEnter the clone after `git clone`, and give the paths from the\nrepository root.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-16T13:25:50-08:00",
+          "tree_id": "1be39c50fb7f2b4a0f31e5332d761e945c8a3161",
+          "url": "https://github.com/microsoft/garnet/commit/b8b0f75802106654b3dacf05fddb7f04a3a944d9"
+        },
+        "date": 1797456857075,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
+            "value": 8802.769579206195,
+            "unit": "ns",
+            "range": "± 57.6655985290764"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
+            "value": 14745.516164679277,
+            "unit": "ns",
+            "range": "± 319.8868290496467"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
+            "value": 6578.3754475911455,
+            "unit": "ns",
+            "range": "± 93.40840257777735"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
+            "value": 12435.485636393229,
+            "unit": "ns",
+            "range": "± 206.631269348974"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
+            "value": 74545.37604836856,
+            "unit": "ns",
+            "range": "± 2361.57444753638"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
+            "value": 6746.75213849103,
+            "unit": "ns",
+            "range": "± 184.4340083270023"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
+            "value": 7181.094970703125,
+            "unit": "ns",
+            "range": "± 103.5680088104996"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
+            "value": 6030.061848958333,
+            "unit": "ns",
+            "range": "± 109.19008445437613"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
+            "value": 6936.333262125651,
+            "unit": "ns",
+            "range": "± 80.3197575473797"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
+            "value": 54503.055013020836,
+            "unit": "ns",
+            "range": "± 837.06345254791"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
+            "value": 8989.381408691406,
+            "unit": "ns",
+            "range": "± 123.35119931776593"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
+            "value": 9906.935628255209,
+            "unit": "ns",
+            "range": "± 82.0130690402802"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
+            "value": 6747.8358968098955,
+            "unit": "ns",
+            "range": "± 114.11780930566307"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
+            "value": 8063.236185709636,
+            "unit": "ns",
+            "range": "± 86.07511400086156"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
+            "value": 66391.25889369419,
+            "unit": "ns",
+            "range": "± 608.3421391098733"
           }
         ]
       }
