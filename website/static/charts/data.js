@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797448812109,
+  "lastUpdate": 1797448868355,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -791629,126 +791629,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "badrishc@microsoft.com",
-            "name": "Badrish Chandramouli",
-            "username": "badrishc"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "67b50105c3565417e9c3b069d7bee856c83eaf52",
-          "message": "Consolidate NuGet dependency updates (supersedes #2339, #2377, #2391) (#2407)\n\n* Consolidate NuGet dependency updates\n\nMoves Microsoft.Extensions.*, System.Text.Json and System.Numerics.Tensors\nto 11.0.0 together. Central transitive pinning rejects a partial move:\nMicrosoft.Extensions.Logging.Console 11.0.0 needs System.Text.Json 11.0.0.\n\nAlso updates Microsoft.CodeAnalysis, Microsoft.NET.Test.Sdk,\nNUnit3TestAdapter, Microsoft.Extensions.TimeProvider.Testing,\nIdentityModel and Microsoft.VisualStudio.Threading.Analyzers, and moves\nStackExchange.Redis to 3.3.1.\n\nNUnit stays at 4.5.1 and StackExchange.Redis at 3.3.x; Dependabot now\nskips NUnit major and StackExchange.Redis minor/major versions. NUnit 5\nrequires a test migration, and StackExchange.Redis 3.4 changes cluster\nrouting in ways the cluster tests need to be migrated for.\n\nTsavorite CI jobs now also run when root build inputs change\n(Directory.Packages.props, Directory.Build.props/targets, global.json),\nwhich Tsavorite inherits.\n\nSupersedes #2339, #2377 and #2391.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087\n\n* Compare ParentNodeId in cluster test config matching\n\nClusterTestUtils.MatchConfig compared ClusterNode.Parent with !=, which\nis reference equality. StackExchange.Redis 3.2.1 always returned null\nfrom Parent, so the check never failed; from 3.2.15 Parent resolves to a\nnode of each configuration, so configurations with a replica never\nmatched and WaitForConfigPropagation timed out.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087\n\n---------\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087",
-          "timestamp": "2026-11-19T11:29:45-08:00",
-          "tree_id": "ebe1ac0f9acf1e41fa59e07c40faa123ea0f6414",
-          "url": "https://github.com/microsoft/garnet/commit/67b50105c3565417e9c3b069d7bee856c83eaf52"
-        },
-        "date": 1795117111982,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AAD)",
-            "value": 25568.432337443035,
-            "unit": "ns",
-            "range": "± 21.59249361909559"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AAD)",
-            "value": 88036.77888997395,
-            "unit": "ns",
-            "range": "± 171.78282025869692"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AAD)",
-            "value": 94663.95370047433,
-            "unit": "ns",
-            "range": "± 188.11836262679924"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AAD)",
-            "value": 70563.95414225261,
-            "unit": "ns",
-            "range": "± 172.17232558961038"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: ACL)",
-            "value": 26996.697649274553,
-            "unit": "ns",
-            "range": "± 35.210309203026526"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: ACL)",
-            "value": 87407.01566569011,
-            "unit": "ns",
-            "range": "± 362.1066908407219"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: ACL)",
-            "value": 94791.62586321149,
-            "unit": "ns",
-            "range": "± 191.0455715278763"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: ACL)",
-            "value": 58307.91425432478,
-            "unit": "ns",
-            "range": "± 144.96839831914397"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AOF)",
-            "value": 27698.901275634766,
-            "unit": "ns",
-            "range": "± 94.9756687827904"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AOF)",
-            "value": 100358.7872273763,
-            "unit": "ns",
-            "range": "± 658.4301225634628"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AOF)",
-            "value": 108960.36970402644,
-            "unit": "ns",
-            "range": "± 677.9531458214833"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AOF)",
-            "value": 99845.17650553385,
-            "unit": "ns",
-            "range": "± 709.2187922481032"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: None)",
-            "value": 26381.067039489746,
-            "unit": "ns",
-            "range": "± 42.76741867100227"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: None)",
-            "value": 88128.5149207482,
-            "unit": "ns",
-            "range": "± 298.1712617917738"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: None)",
-            "value": 93567.72777850811,
-            "unit": "ns",
-            "range": "± 138.68148178780785"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: None)",
-            "value": 56433.02053128756,
-            "unit": "ns",
-            "range": "± 37.81587375607844"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "kmontrose@microsoft.com",
             "name": "kevin-montrose",
             "username": "kevin-montrose"
@@ -797623,6 +797503,126 @@ window.BENCHMARK_DATA = {
             "value": 45328.50576547476,
             "unit": "ns",
             "range": "± 72.69835773423382"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "137208167+GNevez@users.noreply.github.com",
+            "name": "Guilherme Neves",
+            "username": "GNevez"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f7ea2f43063df21335c0eb687ad81010d7de6c20",
+          "message": "Write RESP doubles with invariant culture (#2500)",
+          "timestamp": "2026-12-16T11:12:33-08:00",
+          "tree_id": "75eba89d42119a69b237110a95b2aac776f9ed68",
+          "url": "https://github.com/microsoft/garnet/commit/f7ea2f43063df21335c0eb687ad81010d7de6c20"
+        },
+        "date": 1797448861451,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AAD)",
+            "value": 17636.76839497884,
+            "unit": "ns",
+            "range": "± 149.38339864905885"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AAD)",
+            "value": 61920.858182466945,
+            "unit": "ns",
+            "range": "± 118.16354432637281"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AAD)",
+            "value": 73495.11261858259,
+            "unit": "ns",
+            "range": "± 419.473788823157"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AAD)",
+            "value": 46943.86251322428,
+            "unit": "ns",
+            "range": "± 78.58674794205857"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: ACL)",
+            "value": 19259.66614641462,
+            "unit": "ns",
+            "range": "± 109.42983256518455"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: ACL)",
+            "value": 62124.73970540365,
+            "unit": "ns",
+            "range": "± 111.00806237305935"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: ACL)",
+            "value": 72748.43083308294,
+            "unit": "ns",
+            "range": "± 124.18895054783763"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: ACL)",
+            "value": 46372.5133178711,
+            "unit": "ns",
+            "range": "± 320.5052175744486"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AOF)",
+            "value": 17852.892035929362,
+            "unit": "ns",
+            "range": "± 96.6915995261136"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AOF)",
+            "value": 72080.05591759316,
+            "unit": "ns",
+            "range": "± 336.1754957361581"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AOF)",
+            "value": 87422.44982038226,
+            "unit": "ns",
+            "range": "± 518.1400302449892"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AOF)",
+            "value": 73061.18453543527,
+            "unit": "ns",
+            "range": "± 452.3667760984838"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: None)",
+            "value": 17619.430276724008,
+            "unit": "ns",
+            "range": "± 150.14680703005374"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: None)",
+            "value": 61498.94239220252,
+            "unit": "ns",
+            "range": "± 148.728741044266"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: None)",
+            "value": 73213.08698730469,
+            "unit": "ns",
+            "range": "± 890.4143728121642"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: None)",
+            "value": 46584.9055867513,
+            "unit": "ns",
+            "range": "± 330.923004875556"
           }
         ]
       }
