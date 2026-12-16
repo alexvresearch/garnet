@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797449868141,
+  "lastUpdate": 1797449907863,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -841745,390 +841745,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "badrishc@microsoft.com",
-            "name": "Badrish Chandramouli",
-            "username": "badrishc"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "67b50105c3565417e9c3b069d7bee856c83eaf52",
-          "message": "Consolidate NuGet dependency updates (supersedes #2339, #2377, #2391) (#2407)\n\n* Consolidate NuGet dependency updates\n\nMoves Microsoft.Extensions.*, System.Text.Json and System.Numerics.Tensors\nto 11.0.0 together. Central transitive pinning rejects a partial move:\nMicrosoft.Extensions.Logging.Console 11.0.0 needs System.Text.Json 11.0.0.\n\nAlso updates Microsoft.CodeAnalysis, Microsoft.NET.Test.Sdk,\nNUnit3TestAdapter, Microsoft.Extensions.TimeProvider.Testing,\nIdentityModel and Microsoft.VisualStudio.Threading.Analyzers, and moves\nStackExchange.Redis to 3.3.1.\n\nNUnit stays at 4.5.1 and StackExchange.Redis at 3.3.x; Dependabot now\nskips NUnit major and StackExchange.Redis minor/major versions. NUnit 5\nrequires a test migration, and StackExchange.Redis 3.4 changes cluster\nrouting in ways the cluster tests need to be migrated for.\n\nTsavorite CI jobs now also run when root build inputs change\n(Directory.Packages.props, Directory.Build.props/targets, global.json),\nwhich Tsavorite inherits.\n\nSupersedes #2339, #2377 and #2391.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087\n\n* Compare ParentNodeId in cluster test config matching\n\nClusterTestUtils.MatchConfig compared ClusterNode.Parent with !=, which\nis reference equality. StackExchange.Redis 3.2.1 always returned null\nfrom Parent, so the check never failed; from 3.2.15 Parent resolves to a\nnode of each configuration, so configurations with a replica never\nmatched and WaitForConfigPropagation timed out.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087\n\n---------\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 24bfd4a5-1acd-4994-9c41-70f2f406a087",
-          "timestamp": "2026-11-19T11:29:45-08:00",
-          "tree_id": "ebe1ac0f9acf1e41fa59e07c40faa123ea0f6414",
-          "url": "https://github.com/microsoft/garnet/commit/67b50105c3565417e9c3b069d7bee856c83eaf52"
-        },
-        "date": 1795117850376,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: AAD)",
-            "value": 32765.58787027995,
-            "unit": "ns",
-            "range": "± 83.00276279386205"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: AAD)",
-            "value": 15344.818277994791,
-            "unit": "ns",
-            "range": "± 25.05141759592163"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: AAD)",
-            "value": 14097.1896711077,
-            "unit": "ns",
-            "range": "± 14.713889035434455"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: AAD)",
-            "value": 20189.658752441406,
-            "unit": "ns",
-            "range": "± 78.50586354626678"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: AAD)",
-            "value": 20450.799838726336,
-            "unit": "ns",
-            "range": "± 69.70539448394999"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: AAD)",
-            "value": 40602.76258497972,
-            "unit": "ns",
-            "range": "± 139.05849384085553"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: AAD)",
-            "value": 16447.17420087542,
-            "unit": "ns",
-            "range": "± 52.32621498340968"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: AAD)",
-            "value": 11469.525641305107,
-            "unit": "ns",
-            "range": "± 50.2982554626017"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: AAD)",
-            "value": 15774.981103079659,
-            "unit": "ns",
-            "range": "± 10.397513445273256"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: AAD)",
-            "value": 17651.32715657552,
-            "unit": "ns",
-            "range": "± 239.55826426399892"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: AAD)",
-            "value": 22359.361979893274,
-            "unit": "ns",
-            "range": "± 36.22076150824033"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: AAD)",
-            "value": 2676.109129333496,
-            "unit": "ns",
-            "range": "± 18.19516498930369"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: AAD)",
-            "value": 14458.612343343098,
-            "unit": "ns",
-            "range": "± 61.8559319526306"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: AAD)",
-            "value": 15257.053451538086,
-            "unit": "ns",
-            "range": "± 58.233462710985734"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: AAD)",
-            "value": 16631.38716561454,
-            "unit": "ns",
-            "range": "± 12.754701542987712"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: ACL)",
-            "value": 32761.166922433036,
-            "unit": "ns",
-            "range": "± 177.97223016814672"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: ACL)",
-            "value": 5381.75106455485,
-            "unit": "ns",
-            "range": "± 36.3078215157549"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: ACL)",
-            "value": 2796.970263847938,
-            "unit": "ns",
-            "range": "± 10.572912926749948"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: ACL)",
-            "value": 4993.421024958293,
-            "unit": "ns",
-            "range": "± 7.386326304576294"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: ACL)",
-            "value": 6054.3983065287275,
-            "unit": "ns",
-            "range": "± 6.871645715497682"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: ACL)",
-            "value": 6550.502224261944,
-            "unit": "ns",
-            "range": "± 6.987985634497583"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: ACL)",
-            "value": 2335.876754760742,
-            "unit": "ns",
-            "range": "± 2.1176005013666583"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: ACL)",
-            "value": 2357.3938331604004,
-            "unit": "ns",
-            "range": "± 21.51978645665547"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: ACL)",
-            "value": 3232.7194652557373,
-            "unit": "ns",
-            "range": "± 15.671071157386942"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: ACL)",
-            "value": 4417.730895360311,
-            "unit": "ns",
-            "range": "± 4.155529842047674"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: ACL)",
-            "value": 5376.057357788086,
-            "unit": "ns",
-            "range": "± 17.55266067268836"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: ACL)",
-            "value": 2600.359732764108,
-            "unit": "ns",
-            "range": "± 6.0079210842022155"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: ACL)",
-            "value": 3244.4876316615514,
-            "unit": "ns",
-            "range": "± 18.952035514420356"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: ACL)",
-            "value": 5367.263932448167,
-            "unit": "ns",
-            "range": "± 3.427547942757329"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: ACL)",
-            "value": 2357.888799540202,
-            "unit": "ns",
-            "range": "± 13.15227590028581"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: AOF)",
-            "value": 46947.411006382536,
-            "unit": "ns",
-            "range": "± 256.31380117022997"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: AOF)",
-            "value": 15444.276870727539,
-            "unit": "ns",
-            "range": "± 4.340368199396967"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: AOF)",
-            "value": 13648.099962506976,
-            "unit": "ns",
-            "range": "± 32.89833524203327"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: AOF)",
-            "value": 19752.33860560826,
-            "unit": "ns",
-            "range": "± 83.22597334956136"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: AOF)",
-            "value": 27084.631424967447,
-            "unit": "ns",
-            "range": "± 141.6402081178411"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: AOF)",
-            "value": 47899.58061523437,
-            "unit": "ns",
-            "range": "± 145.88819345538812"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: AOF)",
-            "value": 15548.21133858817,
-            "unit": "ns",
-            "range": "± 95.76572356761469"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: AOF)",
-            "value": 10978.891516549247,
-            "unit": "ns",
-            "range": "± 37.61501279769383"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: AOF)",
-            "value": 16000.082295735678,
-            "unit": "ns",
-            "range": "± 86.6421065511528"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: AOF)",
-            "value": 24701.64662475586,
-            "unit": "ns",
-            "range": "± 70.49901784899795"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: AOF)",
-            "value": 21969.94779750279,
-            "unit": "ns",
-            "range": "± 54.303935595572675"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: AOF)",
-            "value": 2655.5556878309985,
-            "unit": "ns",
-            "range": "± 5.044556869615674"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: AOF)",
-            "value": 21424.088664463587,
-            "unit": "ns",
-            "range": "± 68.60650375042488"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: AOF)",
-            "value": 14787.830481392997,
-            "unit": "ns",
-            "range": "± 51.79872582769865"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: AOF)",
-            "value": 15639.761801583427,
-            "unit": "ns",
-            "range": "± 72.51579200588576"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: None)",
-            "value": 32336.93770926339,
-            "unit": "ns",
-            "range": "± 172.98585678309595"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: None)",
-            "value": 16829.818069458008,
-            "unit": "ns",
-            "range": "± 66.20638077035697"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: None)",
-            "value": 14047.445198645959,
-            "unit": "ns",
-            "range": "± 9.238200938347532"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: None)",
-            "value": 20237.30501912435,
-            "unit": "ns",
-            "range": "± 25.110894901580643"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: None)",
-            "value": 20126.58971296038,
-            "unit": "ns",
-            "range": "± 32.975209186241145"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: None)",
-            "value": 39006.26898662861,
-            "unit": "ns",
-            "range": "± 94.1441708230987"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: None)",
-            "value": 15700.753165108817,
-            "unit": "ns",
-            "range": "± 40.65235851365767"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: None)",
-            "value": 11005.073189368615,
-            "unit": "ns",
-            "range": "± 22.4906669330296"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: None)",
-            "value": 15671.459728534404,
-            "unit": "ns",
-            "range": "± 22.321230759106005"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: None)",
-            "value": 18474.335003477154,
-            "unit": "ns",
-            "range": "± 582.1776304794076"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: None)",
-            "value": 23115.606340680803,
-            "unit": "ns",
-            "range": "± 28.90246836391104"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: None)",
-            "value": 2697.7905371983848,
-            "unit": "ns",
-            "range": "± 7.028311244203022"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: None)",
-            "value": 14326.018306187221,
-            "unit": "ns",
-            "range": "± 19.171910141667823"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: None)",
-            "value": 14924.907619222005,
-            "unit": "ns",
-            "range": "± 19.317385726740167"
-          },
-          {
-            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: None)",
-            "value": 16949.833150227863,
-            "unit": "ns",
-            "range": "± 68.51238682554975"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "kmontrose@microsoft.com",
             "name": "kevin-montrose",
             "username": "kevin-montrose"
@@ -860939,6 +860555,390 @@ window.BENCHMARK_DATA = {
             "value": 15958.532347459059,
             "unit": "ns",
             "range": "± 14.343130739729277"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "137208167+GNevez@users.noreply.github.com",
+            "name": "Guilherme Neves",
+            "username": "GNevez"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f7ea2f43063df21335c0eb687ad81010d7de6c20",
+          "message": "Write RESP doubles with invariant culture (#2500)",
+          "timestamp": "2026-12-16T11:12:33-08:00",
+          "tree_id": "75eba89d42119a69b237110a95b2aac776f9ed68",
+          "url": "https://github.com/microsoft/garnet/commit/f7ea2f43063df21335c0eb687ad81010d7de6c20"
+        },
+        "date": 1797449900198,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: AAD)",
+            "value": 29554.530269077844,
+            "unit": "ns",
+            "range": "± 831.3682627621195"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: AAD)",
+            "value": 12320.23966862605,
+            "unit": "ns",
+            "range": "± 59.723760098359406"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: AAD)",
+            "value": 11797.893811739408,
+            "unit": "ns",
+            "range": "± 28.568682662828746"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: AAD)",
+            "value": 16511.96258799235,
+            "unit": "ns",
+            "range": "± 158.82317628280978"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: AAD)",
+            "value": 18011.517515182495,
+            "unit": "ns",
+            "range": "± 315.5936659289161"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: AAD)",
+            "value": 32343.73486797626,
+            "unit": "ns",
+            "range": "± 410.06619622582855"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: AAD)",
+            "value": 12514.597909109933,
+            "unit": "ns",
+            "range": "± 45.8051016789997"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: AAD)",
+            "value": 9538.941907610211,
+            "unit": "ns",
+            "range": "± 262.1608054046473"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: AAD)",
+            "value": 12787.515115356446,
+            "unit": "ns",
+            "range": "± 42.0588802418462"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: AAD)",
+            "value": 14609.694705963135,
+            "unit": "ns",
+            "range": "± 46.72462526739548"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: AAD)",
+            "value": 20436.856795148153,
+            "unit": "ns",
+            "range": "± 643.0542836188024"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: AAD)",
+            "value": 2469.9509196127615,
+            "unit": "ns",
+            "range": "± 74.0542232082692"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: AAD)",
+            "value": 12272.585210527692,
+            "unit": "ns",
+            "range": "± 18.039925353259225"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: AAD)",
+            "value": 12946.916729853703,
+            "unit": "ns",
+            "range": "± 532.7483071408658"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: AAD)",
+            "value": 12419.187573750814,
+            "unit": "ns",
+            "range": "± 11.863071282540071"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: ACL)",
+            "value": 28443.28293316181,
+            "unit": "ns",
+            "range": "± 76.86256507334508"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: ACL)",
+            "value": 4456.351432800293,
+            "unit": "ns",
+            "range": "± 32.45943555740509"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: ACL)",
+            "value": 2373.6682859567495,
+            "unit": "ns",
+            "range": "± 8.140104632516561"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: ACL)",
+            "value": 4074.8933158287637,
+            "unit": "ns",
+            "range": "± 20.498351089825253"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: ACL)",
+            "value": 4831.824142456055,
+            "unit": "ns",
+            "range": "± 13.804700962343109"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: ACL)",
+            "value": 5424.676151569073,
+            "unit": "ns",
+            "range": "± 29.736878597660755"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: ACL)",
+            "value": 1891.7453110638787,
+            "unit": "ns",
+            "range": "± 37.13398062512122"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: ACL)",
+            "value": 1899.2754357655842,
+            "unit": "ns",
+            "range": "± 6.863920331012628"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: ACL)",
+            "value": 2778.6150098528183,
+            "unit": "ns",
+            "range": "± 31.996591104685383"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: ACL)",
+            "value": 3608.2345158503604,
+            "unit": "ns",
+            "range": "± 15.960385516415919"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: ACL)",
+            "value": 4579.967445373535,
+            "unit": "ns",
+            "range": "± 30.04805845446227"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: ACL)",
+            "value": 2460.7295670760304,
+            "unit": "ns",
+            "range": "± 53.06441197570586"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: ACL)",
+            "value": 2776.3356378995454,
+            "unit": "ns",
+            "range": "± 21.79267577435921"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: ACL)",
+            "value": 4460.043989998953,
+            "unit": "ns",
+            "range": "± 27.361049797345984"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: ACL)",
+            "value": 1897.83344856898,
+            "unit": "ns",
+            "range": "± 4.223630543005594"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: AOF)",
+            "value": 40260.2549961635,
+            "unit": "ns",
+            "range": "± 455.920597598472"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: AOF)",
+            "value": 11917.812961832682,
+            "unit": "ns",
+            "range": "± 68.13793754714352"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: AOF)",
+            "value": 10992.41496567499,
+            "unit": "ns",
+            "range": "± 92.89259812986407"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: AOF)",
+            "value": 15645.245221455893,
+            "unit": "ns",
+            "range": "± 45.78205933006664"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: AOF)",
+            "value": 24543.00856236049,
+            "unit": "ns",
+            "range": "± 301.43848568182597"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: AOF)",
+            "value": 38619.05252075195,
+            "unit": "ns",
+            "range": "± 480.41533705094156"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: AOF)",
+            "value": 12409.419715372722,
+            "unit": "ns",
+            "range": "± 48.61556241233374"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: AOF)",
+            "value": 9682.110937209356,
+            "unit": "ns",
+            "range": "± 353.6573010134517"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: AOF)",
+            "value": 13366.64193013509,
+            "unit": "ns",
+            "range": "± 394.39958067134626"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: AOF)",
+            "value": 21120.239878037395,
+            "unit": "ns",
+            "range": "± 301.90372025145297"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: AOF)",
+            "value": 19487.08363414946,
+            "unit": "ns",
+            "range": "± 709.5441493811614"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: AOF)",
+            "value": 2497.982784188312,
+            "unit": "ns",
+            "range": "± 93.93527291071673"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: AOF)",
+            "value": 17904.456691741943,
+            "unit": "ns",
+            "range": "± 329.23909408740155"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: AOF)",
+            "value": 11951.99990641276,
+            "unit": "ns",
+            "range": "± 205.76567416551268"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: AOF)",
+            "value": 12420.765694936117,
+            "unit": "ns",
+            "range": "± 47.75070261066937"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetDel(Params: None)",
+            "value": 31760.163330078125,
+            "unit": "ns",
+            "range": "± 59.29833626740249"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HExists(Params: None)",
+            "value": 12091.616759080152,
+            "unit": "ns",
+            "range": "± 52.43867763013141"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGet(Params: None)",
+            "value": 10883.531766255697,
+            "unit": "ns",
+            "range": "± 22.628619797303887"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HGetAll(Params: None)",
+            "value": 16584.1826171875,
+            "unit": "ns",
+            "range": "± 572.4311532834676"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrby(Params: None)",
+            "value": 17972.27619832357,
+            "unit": "ns",
+            "range": "± 58.40953517754368"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HIncrbyFloat(Params: None)",
+            "value": 32537.13776157924,
+            "unit": "ns",
+            "range": "± 1051.401208429638"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HKeys(Params: None)",
+            "value": 12209.664541391227,
+            "unit": "ns",
+            "range": "± 74.59044375190093"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HLen(Params: None)",
+            "value": 9670.323932150135,
+            "unit": "ns",
+            "range": "± 367.18792284852566"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMGet(Params: None)",
+            "value": 12180.058492807242,
+            "unit": "ns",
+            "range": "± 24.12942486043838"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HMSet(Params: None)",
+            "value": 15015.648936345027,
+            "unit": "ns",
+            "range": "± 17.640746028975524"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HRandField(Params: None)",
+            "value": 19632.191576639812,
+            "unit": "ns",
+            "range": "± 94.83686099411115"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HScan(Params: None)",
+            "value": 2417.1485117398774,
+            "unit": "ns",
+            "range": "± 8.85317145211228"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HSetNx(Params: None)",
+            "value": 11928.020365397135,
+            "unit": "ns",
+            "range": "± 73.0307474336252"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HStrLen(Params: None)",
+            "value": 12409.721505367395,
+            "unit": "ns",
+            "range": "± 385.6925027110265"
+          },
+          {
+            "name": "BDN.benchmark.Operations.HashObjectOperations.HVals(Params: None)",
+            "value": 13059.213048662457,
+            "unit": "ns",
+            "range": "± 154.71178432566813"
           }
         ]
       }
