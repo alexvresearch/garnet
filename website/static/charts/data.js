@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797454829719,
+  "lastUpdate": 1797454840244,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -713895,210 +713895,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "a406cd403a3231a5ad5a4ac8763b121344c29f27",
-          "message": "Bunch of misc validation fixes (#2411)\n\n* failing test for #2393\n\n* fix for #2393\n\n* failing test for #2394\n\n* fixes #2394\n\n* failing test for #2395\n\n* fix for #2395\n\n* failing test for #2396\n\n* fix for #2396\n\n* failing tests for #2398\n\n* fix for #2398\n\n* formatting\n\n* failing test for #2399\n\n* fix #2399\n\n* failing test for #2400\n\n* fix #2400\n\n* fix #2400\n\n* failing test for #2401\n\n* fix #2401\n\n* failing test for #2402\n\n* fix #2402\n\n* failing test for the parts of #2403 we're going to fix\n\n* fix #2403\n\n* address feedback; fix hincrby validation of trailing numbers\n\n* address feedback; fix zero count handling in various commands\n\n* fix validation of values already stored in hash during hincrby",
-          "timestamp": "2026-11-19T15:32:35-05:00",
-          "tree_id": "de27c67b331048ecbb9f2279c14995910e5629b5",
-          "url": "https://github.com/microsoft/garnet/commit/a406cd403a3231a5ad5a4ac8763b121344c29f27"
-        },
-        "date": 1795120517776,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Managed,Limit)",
-            "value": 1733.860465116279,
-            "unit": "ns",
-            "range": "± 158.8259804492435"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Managed,Limit)",
-            "value": 1400.626582278481,
-            "unit": "ns",
-            "range": "± 199.1036559754361"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Managed,Limit)",
-            "value": 2282.2098765432097,
-            "unit": "ns",
-            "range": "± 136.43915457534382"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Managed,Limit)",
-            "value": 190528.27777777778,
-            "unit": "ns",
-            "range": "± 5337.520580636477"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Managed,Limit)",
-            "value": 3231.3673469387754,
-            "unit": "ns",
-            "range": "± 1107.9541598667718"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Managed,Limit)",
-            "value": 7949.714285714285,
-            "unit": "ns",
-            "range": "± 192.35907643184993"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Managed,None)",
-            "value": 1769.6010101010102,
-            "unit": "ns",
-            "range": "± 146.72767326244255"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Managed,None)",
-            "value": 2879.61,
-            "unit": "ns",
-            "range": "± 902.3896770198112"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Managed,None)",
-            "value": 2448.2340425531916,
-            "unit": "ns",
-            "range": "± 103.94610074163174"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Managed,None)",
-            "value": 180115.92307692306,
-            "unit": "ns",
-            "range": "± 1306.3298754869475"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Managed,None)",
-            "value": 3876.44,
-            "unit": "ns",
-            "range": "± 1653.5275748556721"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Managed,None)",
-            "value": 10425.714285714286,
-            "unit": "ns",
-            "range": "± 278.61713503750616"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Native,None)",
-            "value": 3276.48,
-            "unit": "ns",
-            "range": "± 630.850900119686"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Native,None)",
-            "value": 2279.14,
-            "unit": "ns",
-            "range": "± 1022.8222790619368"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Native,None)",
-            "value": 3155.53,
-            "unit": "ns",
-            "range": "± 988.2732462188377"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Native,None)",
-            "value": 147551.15384615384,
-            "unit": "ns",
-            "range": "± 1189.429334187467"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Native,None)",
-            "value": 3031.5353535353534,
-            "unit": "ns",
-            "range": "± 959.4349986291496"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Native,None)",
-            "value": 10263.81,
-            "unit": "ns",
-            "range": "± 1333.3560202236556"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Tracked,Limit)",
-            "value": 2869.88,
-            "unit": "ns",
-            "range": "± 935.074245202168"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Tracked,Limit)",
-            "value": 2575.9,
-            "unit": "ns",
-            "range": "± 1009.1332264309151"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Tracked,Limit)",
-            "value": 3563.53,
-            "unit": "ns",
-            "range": "± 904.7059732757425"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Tracked,Limit)",
-            "value": 215008.57142857142,
-            "unit": "ns",
-            "range": "± 6019.98731959149"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Tracked,Limit)",
-            "value": 4002.21,
-            "unit": "ns",
-            "range": "± 635.9850594617658"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Tracked,Limit)",
-            "value": 7839.3,
-            "unit": "ns",
-            "range": "± 140.4392090143327"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Tracked,None)",
-            "value": 1678.0263157894738,
-            "unit": "ns",
-            "range": "± 66.15041698387716"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Tracked,None)",
-            "value": 1432.8214285714287,
-            "unit": "ns",
-            "range": "± 89.04190981756116"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Tracked,None)",
-            "value": 3435.31,
-            "unit": "ns",
-            "range": "± 1010.1694096846461"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Tracked,None)",
-            "value": 210001.23333333334,
-            "unit": "ns",
-            "range": "± 6220.910089386431"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Tracked,None)",
-            "value": 4443.790322580645,
-            "unit": "ns",
-            "range": "± 212.54177117681178"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Tracked,None)",
-            "value": 10961.07142857143,
-            "unit": "ns",
-            "range": "± 318.8482082342315"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "193022578+jayhemnani9910@users.noreply.github.com",
             "name": "Jay Hemnani",
             "username": "jayhemnani9910"
@@ -724089,6 +723885,210 @@ window.BENCHMARK_DATA = {
             "value": 6911.9111111111115,
             "unit": "ns",
             "range": "± 880.4072205703785"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "43629888+ZainnQureshii@users.noreply.github.com",
+            "name": "Zain Qureshi",
+            "username": "ZainnQureshii"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "06054280ee3e0574112466e60c2a4b8e22799c5f",
+          "message": "[Docs] Fix file paths and type names in the developer configuration guide (#2504)\n\nThe developer configuration guide pointed to source files under\nGarnetServer\\Configuration and Garnet.test, which are now in\nlibs/host/Configuration and test/standalone/Garnet.test. Give the paths\nfrom the repository root, and fix the same test path in the configuration\nsteps of the Copilot instructions and the add-garnet-command skill.\n\nThe guide also named Newtonsoft.Json, StreamProviderBase and\nOptionsAttribute. The GarnetConf provider reads and writes JSON with\nSystem.Text.Json, StreamProviderFactory.GetStreamProvider() returns an\nIStreamProvider, and the attribute on each setting is OptionAttribute.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-16T12:56:06-08:00",
+          "tree_id": "9cf7711a96e539765747c098889d1e4b5e310fdc",
+          "url": "https://github.com/microsoft/garnet/commit/06054280ee3e0574112466e60c2a4b8e22799c5f"
+        },
+        "date": 1797454799385,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Managed,Limit)",
+            "value": 1475.4022988505747,
+            "unit": "ns",
+            "range": "± 397.8614185451347"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Managed,Limit)",
+            "value": 1329.8111111111111,
+            "unit": "ns",
+            "range": "± 269.2179224397895"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Managed,Limit)",
+            "value": 1805.4444444444443,
+            "unit": "ns",
+            "range": "± 266.4369715340754"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Managed,Limit)",
+            "value": 194422.84615384616,
+            "unit": "ns",
+            "range": "± 2666.96731157801"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Managed,Limit)",
+            "value": 1901.5227272727273,
+            "unit": "ns",
+            "range": "± 253.211917846698"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Managed,Limit)",
+            "value": 7131.734693877551,
+            "unit": "ns",
+            "range": "± 755.4098983029207"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Managed,None)",
+            "value": 1431.6966292134832,
+            "unit": "ns",
+            "range": "± 227.66364765983482"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Managed,None)",
+            "value": 1222.715909090909,
+            "unit": "ns",
+            "range": "± 252.77623782835744"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Managed,None)",
+            "value": 1781.1724137931035,
+            "unit": "ns",
+            "range": "± 232.51692646045683"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Managed,None)",
+            "value": 210713.86363636365,
+            "unit": "ns",
+            "range": "± 3138.767020517915"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Managed,None)",
+            "value": 2027.1046511627908,
+            "unit": "ns",
+            "range": "± 260.79764655514134"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Managed,None)",
+            "value": 7691.112903225807,
+            "unit": "ns",
+            "range": "± 659.8874579979538"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Native,None)",
+            "value": 1244.6631578947367,
+            "unit": "ns",
+            "range": "± 250.27515115926707"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Native,None)",
+            "value": 1239.9673913043478,
+            "unit": "ns",
+            "range": "± 267.74165221642573"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Native,None)",
+            "value": 1995.5280898876404,
+            "unit": "ns",
+            "range": "± 319.1158627537696"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Native,None)",
+            "value": 155253.41666666666,
+            "unit": "ns",
+            "range": "± 1109.7448075475677"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Native,None)",
+            "value": 2093.5555555555557,
+            "unit": "ns",
+            "range": "± 288.18997756867986"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Native,None)",
+            "value": 6995.3488372093025,
+            "unit": "ns",
+            "range": "± 429.6156358048946"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Tracked,Limit)",
+            "value": 1176.297619047619,
+            "unit": "ns",
+            "range": "± 155.95989442469357"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Tracked,Limit)",
+            "value": 1014.3095238095239,
+            "unit": "ns",
+            "range": "± 111.73171138889349"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Tracked,Limit)",
+            "value": 1985.279569892473,
+            "unit": "ns",
+            "range": "± 435.35121667532127"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Tracked,Limit)",
+            "value": 222044.52702702704,
+            "unit": "ns",
+            "range": "± 6741.5826137590375"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Tracked,Limit)",
+            "value": 2071.7272727272725,
+            "unit": "ns",
+            "range": "± 303.03722040171624"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Tracked,Limit)",
+            "value": 8141.265957446809,
+            "unit": "ns",
+            "range": "± 535.7536782653759"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupHit(Params: Tracked,None)",
+            "value": 1342.0967741935483,
+            "unit": "ns",
+            "range": "± 428.67556558889544"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LookupMiss(Params: Tracked,None)",
+            "value": 1096.2173913043478,
+            "unit": "ns",
+            "range": "± 300.51458892332886"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadOuterHit(Params: Tracked,None)",
+            "value": 1871.4831460674156,
+            "unit": "ns",
+            "range": "± 292.953692910654"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadInnerHit(Params: Tracked,None)",
+            "value": 224675.24074074073,
+            "unit": "ns",
+            "range": "± 6068.555097274883"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.LoadMiss(Params: Tracked,None)",
+            "value": 1947.2417582417581,
+            "unit": "ns",
+            "range": "± 445.1068620919236"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScriptCacheOperations.Digest(Params: Tracked,None)",
+            "value": 6930.554347826087,
+            "unit": "ns",
+            "range": "± 430.73316908257914"
           }
         ]
       }
